@@ -1,0 +1,9 @@
+openpyxl
+pathlib
+radians
+
+math:
+sin
+cos
+asin
+sqrt
